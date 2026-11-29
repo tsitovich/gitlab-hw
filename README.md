@@ -19,7 +19,7 @@ WHERE
 ```
 
 
-![Название скриншота 1](ссылка на скриншот 1)
+![Название скриншота 1](https://github.com/tsitovich/gitlab-hw/blob/index/img/Screenshot_1.png)
 
 
 ---
@@ -89,7 +89,7 @@ GROUP BY
 
 
 
-![Название скриншота 2](ссылка на скриншот 2)
+![Название скриншота 2](https://github.com/tsitovich/gitlab-hw/blob/index/img/Screenshot_2.png)
 
 
 ---
