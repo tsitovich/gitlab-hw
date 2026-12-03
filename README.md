@@ -38,15 +38,15 @@
 Приложите скриншоты конфигурации, выполнения работы: состояния и режимы работы серверов.
 
 
-![Название скриншота 2](ссылка на скриншот 2)
+![Название скриншота 2](https://github.com/tsitovich/gitlab-hw/blob/replication/img/Screenshot_2-1.png)
 
-![Название скриншота 2](ссылка на скриншот 2)
+![Название скриншота 2](https://github.com/tsitovich/gitlab-hw/blob/replication/img/Screenshot_2-2.png)
 
-![Название скриншота 2](ссылка на скриншот 2)
+![Название скриншота 2](https://github.com/tsitovich/gitlab-hw/blob/replication/img/Screenshot_2-3.png)
 
-![Название скриншота 2](ссылка на скриншот 2)
+![Название скриншота 2](https://github.com/tsitovich/gitlab-hw/blob/replication/img/Screenshot_2-4.png)
 
-![Название скриншота 2](ссылка на скриншот 2)
+![Название скриншота 2](https://github.com/tsitovich/gitlab-hw/blob/replication/img/Screenshot_2-5.png)
 
 ---
 
@@ -57,15 +57,15 @@
 
 
 
-![Название скриншота](ссылка на скриншот)
+![Название скриншота](https://github.com/tsitovich/gitlab-hw/blob/replication/img/Screenshot_3-1.png)
 
-![Название скриншота 2](ссылка на скриншот 2)
+![Название скриншота 2](https://github.com/tsitovich/gitlab-hw/blob/replication/img/Screenshot_3-2.png)
 
-![Название скриншота 2](ссылка на скриншот 2)
+![Название скриншота 2](https://github.com/tsitovich/gitlab-hw/blob/replication/img/Screenshot_3-3.png)
 
-![Название скриншота 2](ссылка на скриншот 2)
+![Название скриншота 2](https://github.com/tsitovich/gitlab-hw/blob/replication/img/Screenshot_3-4.png)
 
-![Название скриншота 2](ссылка на скриншот 2)
+![Название скриншота 2](https://github.com/tsitovich/gitlab-hw/blob/replication/img/Screenshot_3-5.png)
 
-![Название скриншота 2](ссылка на скриншот 2)
+![Название скриншота 2](https://github.com/tsitovich/gitlab-hw/blob/replication/img/Screenshot_3-6.png)
 
