@@ -77,7 +77,6 @@ mysqladmin -u root -p flush-logs
 mysqlbinlog /var/lib/mysql/binlog.000002 > /backups/incremental_backup.sql
 
 *
-
 Основные сценарии преимущества реплики:
  - Мгновенное аварийное переключение (Failover)
  - Снятие бэкапов без нагрузки на «боевую» базу (Zero-impact backups)
