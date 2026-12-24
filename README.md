@@ -26,11 +26,11 @@
 
 Выполняю сканирование, чтобы получить список открытых портов и точные версии служб на атакуемой машине
 
-![Название скриншота 1]()
+![Название скриншота 1](https://github.com/tsitovich/gitlab-hw/blob/metasploitable/img/Screenshot_1.png)
 
 Разрешённые сетевые службы в Metasploitable:
 
-![Название скриншота 2]()
+![Название скриншота 2](https://github.com/tsitovich/gitlab-hw/blob/metasploitable/img/Screenshot_2.png)
 
 Обнаруженные уязвимости:
 
