@@ -13,19 +13,19 @@
 
 Добавляю пользователя cryptouser
 
-![Название скриншота 1](ссылка на скриншот 1)
+![Название скриншота 1](https://github.com/tsitovich/gitlab-hw/blob/host_protection/img/Screenshot_1-1.png)
 
 Шифрую домашний каталог пользователя с помощью eCryptfs
 
-![Название скриншота 1](ссылка на скриншот 1)
+![Название скриншота 1](https://github.com/tsitovich/gitlab-hw/blob/host_protection/img/Screenshot_1-2.png)
 
 Домашний каталог пользователя с исходными данными
 
-![Название скриншота 1](ссылка на скриншот 1)
+![Название скриншота 1](https://github.com/tsitovich/gitlab-hw/blob/host_protection/img/Screenshot_1-3.png)
 
 Домашний каталог пользователя с зашифрованными данными
 
-![Название скриншота 1](ссылка на скриншот 1)
+![Название скриншота 1](https://github.com/tsitovich/gitlab-hw/blob/host_protection/img/Screenshot_1-4.png)
 
 
 
@@ -42,17 +42,17 @@
 
 Установил поддержку LUKS
 
-![Название скриншота 2](ссылка на скриншот 2)
+![Название скриншота 2](https://github.com/tsitovich/gitlab-hw/blob/host_protection/img/Screenshot_2-1.png)
 
 Создал раздел 100 Мб
 
-![Название скриншота 2](ссылка на скриншот 2)
+![Название скриншота 2](https://github.com/tsitovich/gitlab-hw/blob/host_protection/img/Screenshot_2-2.png)
 
 Шифрую созданный раздел с помощью LUKS
 
-![Название скриншота 2](ссылка на скриншот 2)
+![Название скриншота 2](https://github.com/tsitovich/gitlab-hw/blob/host_protection/img/Screenshot_2-3.png)
 
-![Название скриншота 2](ссылка на скриншот 2)
+![Название скриншота 2](https://github.com/tsitovich/gitlab-hw/blob/host_protection/img/Screenshot_2-4.png)
 
 
 
@@ -66,10 +66,10 @@
 В качестве ответа пришлите снимки экрана с поэтапным выполнением задания.
 
 
-![Название скриншота](ссылка на скриншот)
+![Название скриншота](https://github.com/tsitovich/gitlab-hw/blob/host_protection/img/Screenshot_3-1.png)
 
-![Название скриншота 1](ссылка на скриншот 1)
+![Название скриншота 1](https://github.com/tsitovich/gitlab-hw/blob/host_protection/img/Screenshot_3-2.png)
 
-![Название скриншота 1](ссылка на скриншот 1)
+![Название скриншота 1](https://github.com/tsitovich/gitlab-hw/blob/host_protection/img/Screenshot_3-3.png)
 
-![Название скриншота 1](ссылка на скриншот 1)
+![Название скриншота 1](https://github.com/tsitovich/gitlab-hw/blob/host_protection/img/Screenshot_3-4.png)
